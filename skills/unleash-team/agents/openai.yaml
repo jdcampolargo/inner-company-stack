@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash Team"
+  short_description: "Define complementary roles and relationship types"
+  default_prompt: "Use $unleash-team to define the complementary role, relationship type, and evidence-producing trial this venture needs. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

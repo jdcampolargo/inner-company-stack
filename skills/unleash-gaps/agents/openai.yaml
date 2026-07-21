@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash Gaps"
+  short_description: "Choose how to close a critical resource gap"
+  default_prompt: "Use $unleash-gaps to choose the least irreversible route for the resource gap blocking our next milestone. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash Customer Interviews"
+  short_description: "Run honest customer interviews and observation"
+  default_prompt: "Use $unleash-interviews to gather and synthesize firsthand customer evidence without overstating what the sample proves. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

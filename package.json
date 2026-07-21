@@ -1,0 +1,65 @@
+{
+  "name": "icstack",
+  "version": "0.1.0",
+  "description": "Evidence-driven AI workflows for discovering, validating, building, and learning from an inner company.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Inner Company Stack contributors",
+  "private": false,
+  "bin": {
+    "icstack": "dist/cli.js"
+  },
+  "files": [
+    "bin",
+    "dist",
+    "src",
+    "scripts",
+    "tests",
+    "skills",
+    "references",
+    "templates",
+    "schemas",
+    ".codex-plugin",
+    ".claude-plugin",
+    "setup",
+    "tsconfig.json",
+    "bun.lock",
+    "README.md",
+    "AGENTS.md",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "docs",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "bun build src/cli.ts --target=bun --outdir=dist",
+    "check": "tsc --noEmit",
+    "test": "bun test",
+    "test:coverage": "bun test --coverage",
+    "validate:skills": "bun run scripts/validate-skills.ts",
+    "validate:contracts": "bun run scripts/validate-contracts.ts",
+    "test:package": "bun run scripts/smoke-package.ts",
+    "verify": "bun run check && bun run test && bun run validate:skills && bun run validate:contracts && bun run build",
+    "prepack": "bun run build",
+    "dev": "bun run src/cli.ts"
+  },
+  "engines": {
+    "bun": ">=1.2.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "ai-agents",
+    "agent-skills",
+    "entrepreneurship",
+    "customer-discovery",
+    "product-development",
+    "codex",
+    "claude-code"
+  ],
+  "devDependencies": {
+    "@types/bun": "^1.2.19",
+    "typescript": "^5.8.3"
+  }
+}

@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash QA"
+  short_description: "Test real product behavior before launch"
+  default_prompt: "Use $unleash-qa to exercise this runnable product, capture behavioral evidence, and issue a release-blocking QA verdict when warranted. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

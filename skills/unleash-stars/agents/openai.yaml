@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash STARS"
+  short_description: "Discover usable founder resources conversationally"
+  default_prompt: "Use $unleash-stars as a direct one-question-at-a-time conversation. Do not lecture me or list the STARS categories first; reflect each answer briefly, ask one sharp next question, and return to $unleash automatically when the inventory is complete."
+policy:
+  allow_implicit_invocation: true

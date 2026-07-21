@@ -1,0 +1,29 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://inner-company-stack.dev/schemas/specialist-registry.schema.json",
+  "title": "Inner Company Stack specialist registry",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "specialists"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "specialists": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["skill", "title", "stage", "decision_responsibility", "artifact_template", "required_headings", "handoff_targets"],
+        "properties": {
+          "skill": { "type": "string", "pattern": "^unleash(?:-[a-z0-9]+)*$" },
+          "title": { "type": "string", "minLength": 1, "pattern": "\\S" },
+          "stage": { "enum": ["orientation", "opportunity", "founder-fit", "research", "validation", "advantage", "solution", "experiment", "product", "build", "launch", "measure", "decision", "scale"] },
+          "decision_responsibility": { "type": "string", "minLength": 1, "pattern": "\\S" },
+          "artifact_template": { "type": "string", "pattern": "^[a-z0-9-]+\\.md$" },
+          "required_headings": { "type": "array", "minItems": 1, "items": { "type": "string", "minLength": 1, "pattern": "\\S" }, "uniqueItems": true },
+          "handoff_targets": { "type": "array", "minItems": 1, "items": { "type": "string", "pattern": "^unleash(?:-[a-z0-9]+)*$" }, "uniqueItems": true }
+        }
+      }
+    }
+  }
+}

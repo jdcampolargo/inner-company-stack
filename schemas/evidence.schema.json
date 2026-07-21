@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://inner-company-stack.dev/schemas/evidence.schema.json",
+  "title": "Inner Company Stack evidence record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "id", "kind", "claim", "source", "captured_at", "strength", "tags", "created_at"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "id": { "type": "string", "pattern": "^ev_[a-f0-9]{12}$" },
+    "kind": {
+      "enum": [
+        "observation",
+        "customer-statement",
+        "customer-behavior",
+        "transaction",
+        "market-source",
+        "competitor-source",
+        "experiment-result",
+        "product-telemetry",
+        "repository-fact",
+        "artifact"
+      ]
+    },
+    "claim": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "source": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "captured_at": { "type": "string", "format": "date-time" },
+    "strength": { "enum": ["weak", "moderate", "strong"] },
+    "tags": { "type": "array", "items": { "type": "string", "minLength": 1, "pattern": "\\S" }, "uniqueItems": true },
+    "created_at": { "type": "string", "format": "date-time" }
+  }
+}

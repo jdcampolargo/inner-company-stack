@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash Launch"
+  short_description: "Verify and run one bounded launch"
+  default_prompt: "Use $unleash-launch to verify the complete delivery system and prepare or execute one authorized, evidence-tracked launch. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

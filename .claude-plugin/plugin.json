@@ -1,0 +1,15 @@
+{
+  "name": "icstack",
+  "version": "0.1.0",
+  "description": "Evidence-driven workflows for discovering, validating, building, launching, and learning from a company.",
+  "author": {
+    "name": "Inner Company Stack contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "entrepreneurship",
+    "customer-discovery",
+    "product-development",
+    "agent-skills"
+  ]
+}

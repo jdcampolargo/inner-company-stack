@@ -1,0 +1,30 @@
+{
+  "name": "icstack",
+  "version": "0.1.0",
+  "description": "Evidence-driven workflows for discovering, validating, building, launching, and learning from a company.",
+  "author": {
+    "name": "Inner Company Stack contributors"
+  },
+  "license": "MIT",
+  "keywords": [
+    "entrepreneurship",
+    "customer-discovery",
+    "product-development",
+    "agent-skills"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Inner Company Stack",
+    "shortDescription": "Evidence-driven company-building workflows",
+    "longDescription": "Discover unmet needs, test founder fit, build a narrow solution, launch, measure, and make evidence-backed venture decisions.",
+    "developerName": "Inner Company Stack contributors",
+    "category": "Productivity",
+    "capabilities": ["Interactive", "Write"],
+    "defaultPrompt": [
+      "Find the earliest venture bottleneck and route it.",
+      "Map my STARS to evidence-worthy unmet needs.",
+      "Review the evidence and choose the next experiment."
+    ],
+    "brandColor": "#1F6B5C"
+  }
+}

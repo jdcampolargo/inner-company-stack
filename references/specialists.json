@@ -1,0 +1,302 @@
+{
+  "schema_version": 1,
+  "specialists": [
+    {
+      "skill": "unleash",
+      "title": "Inner Company Orchestrator",
+      "stage": "orientation",
+      "decision_responsibility": "Identify the current venture bottleneck and route exactly one owned next decision.",
+      "artifact_template": "unleash-run.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-passions", "unleash-needs", "unleash-solutions", "unleash-stars", "unleash-star-opportunities", "unleash-market", "unleash-interviews", "unleash-alternatives", "unleash-advantage", "unleash-network", "unleash-fit", "unleash-gaps", "unleash-team", "unleash-choose", "unleash-wedge", "unleash-experiment", "unleash-pricing", "unleash-finance", "unleash-prd", "unleash-ux", "unleash-architecture", "unleash-build", "unleash-review", "unleash-qa", "unleash-launch", "unleash-outreach", "unleash-measure", "unleash-decision", "unleash-scale", "unleash-capital", "unleash-risk", "unleash-context"]
+    },
+    {
+      "skill": "unleash-passions",
+      "title": "Passion and Perseverance Investigator",
+      "stage": "orientation",
+      "decision_responsibility": "Determine which recurring interests have demonstrated pull and credible perseverance.",
+      "artifact_template": "passions.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-needs", "unleash-stars", "unleash-experiment"]
+    },
+    {
+      "skill": "unleash-needs",
+      "title": "Customer Need Explorer",
+      "stage": "opportunity",
+      "decision_responsibility": "Determine whether a customer need is specific, solution-independent, and ready for research.",
+      "artifact_template": "needs.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-market", "unleash-interviews", "unleash-alternatives", "unleash-star-opportunities", "unleash-solutions", "unleash-passions"]
+    },
+    {
+      "skill": "unleash-solutions",
+      "title": "Solution Possibility Designer",
+      "stage": "solution",
+      "decision_responsibility": "Generate and compare genuinely different mechanisms for an evidenced customer need.",
+      "artifact_template": "solutions.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-fit", "unleash-wedge", "unleash-experiment", "unleash-alternatives", "unleash-needs"]
+    },
+    {
+      "skill": "unleash-stars",
+      "title": "STARS Cartographer",
+      "stage": "founder-fit",
+      "decision_responsibility": "Verify the founder's usable and unusual skills, technologies, assets, relationships, reputation, and inner strengths.",
+      "artifact_template": "stars.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-star-opportunities", "unleash-fit", "unleash-gaps", "unleash-team", "unleash-advantage"]
+    },
+    {
+      "skill": "unleash-star-opportunities",
+      "title": "Unique Opportunity Combiner",
+      "stage": "opportunity",
+      "decision_responsibility": "Generate additional research-worthy needs made visible by verified STARS combinations.",
+      "artifact_template": "star-opportunities.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-needs", "unleash-gaps", "unleash-stars"]
+    },
+    {
+      "skill": "unleash-market",
+      "title": "Market Researcher",
+      "stage": "research",
+      "decision_responsibility": "Determine whether current source-backed market evidence justifies direct investigation of a need and segment.",
+      "artifact_template": "market.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-interviews", "unleash-alternatives", "unleash-fit", "unleash-choose", "unleash-risk", "unleash-needs", "unleash-decision"]
+    },
+    {
+      "skill": "unleash-interviews",
+      "title": "Customer Interviewer and Observer",
+      "stage": "validation",
+      "decision_responsibility": "Determine what observed customer behavior supports, narrows, or rejects the need hypothesis.",
+      "artifact_template": "customer-evidence.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-needs", "unleash-alternatives", "unleash-advantage", "unleash-experiment", "unleash-measure", "unleash-choose", "unleash-decision"]
+    },
+    {
+      "skill": "unleash-alternatives",
+      "title": "Status Quo and Competitor Analyst",
+      "stage": "research",
+      "decision_responsibility": "Identify the alternatives customers actually use for the same progress, including delay and nonconsumption.",
+      "artifact_template": "alternatives.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-needs", "unleash-interviews", "unleash-advantage", "unleash-pricing", "unleash-wedge", "unleash-launch", "unleash-market"]
+    },
+    {
+      "skill": "unleash-advantage",
+      "title": "Advantage Strategist",
+      "stage": "advantage",
+      "decision_responsibility": "Determine whether a customer-valued difference can remain meaningful against the strongest current alternative.",
+      "artifact_template": "advantage.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-fit", "unleash-network", "unleash-wedge", "unleash-choose", "unleash-launch", "unleash-gaps", "unleash-alternatives", "unleash-interviews", "unleash-experiment", "unleash-decision", "unleash"]
+    },
+    {
+      "skill": "unleash-network",
+      "title": "Network Mechanism Strategist",
+      "stage": "advantage",
+      "decision_responsibility": "Determine whether a bounded network loop has a credible mechanism, viable cold-start cell, and testable liquidity threshold.",
+      "artifact_template": "network.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-needs", "unleash-interviews", "unleash-alternatives", "unleash-advantage", "unleash-risk", "unleash-pricing", "unleash-experiment", "unleash-prd", "unleash-scale", "unleash-decision"]
+    },
+    {
+      "skill": "unleash-fit",
+      "title": "Founder Fit Analyst",
+      "stage": "founder-fit",
+      "decision_responsibility": "Determine whether an opportunity fits the founder's passion, perseverance, STARS, constraints, and role.",
+      "artifact_template": "fit.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-stars", "unleash-passions", "unleash-context", "unleash-gaps", "unleash-choose", "unleash-advantage", "unleash-needs", "unleash-solutions"]
+    },
+    {
+      "skill": "unleash-gaps",
+      "title": "Resource Gap Planner",
+      "stage": "founder-fit",
+      "decision_responsibility": "Choose how each material resource gap will be closed, deferred, partnered for, or designed around.",
+      "artifact_template": "resource-gaps.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-team", "unleash-capital", "unleash-experiment", "unleash-choose", "unleash-architecture", "unleash-decision"]
+    },
+    {
+      "skill": "unleash-team",
+      "title": "Team and Partner Designer",
+      "stage": "founder-fit",
+      "decision_responsibility": "Choose the role, team, cofounder, supplier, or partner configuration for a named resource gap.",
+      "artifact_template": "team.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-fit", "unleash-gaps", "unleash-architecture", "unleash-choose", "unleash-build", "unleash-decision"]
+    },
+    {
+      "skill": "unleash-choose",
+      "title": "Opportunity Selector",
+      "stage": "opportunity",
+      "decision_responsibility": "Select one opportunity for the next venture cycle or decide that none is ready.",
+      "artifact_template": "opportunity-decision.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-wedge", "unleash-market", "unleash-interviews", "unleash-experiment", "unleash-context", "unleash-decision", "unleash-passions", "unleash-needs", "unleash-solutions", "unleash-stars", "unleash-alternatives", "unleash-advantage", "unleash-network", "unleash-fit", "unleash-gaps", "unleash-team", "unleash-pricing", "unleash-finance", "unleash-capital", "unleash-risk", "unleash-launch"]
+    },
+    {
+      "skill": "unleash-wedge",
+      "title": "Narrow Wedge Strategist",
+      "stage": "solution",
+      "decision_responsibility": "Define the narrowest customer, circumstance, promise, and solution that can deliver recognizable value.",
+      "artifact_template": "wedge.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-experiment", "unleash-pricing", "unleash-prd", "unleash-decision", "unleash-advantage", "unleash-gaps", "unleash-solutions", "unleash-choose"]
+    },
+    {
+      "skill": "unleash-experiment",
+      "title": "Experiment Designer",
+      "stage": "experiment",
+      "decision_responsibility": "Design the cheapest valid experiment capable of changing the current strategic decision.",
+      "artifact_template": "experiment.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-interviews", "unleash-build", "unleash-qa", "unleash-launch", "unleash-outreach", "unleash-measure", "unleash-decision", "unleash-risk", "unleash-prd", "unleash-wedge", "unleash-needs", "unleash-market", "unleash-alternatives"]
+    },
+    {
+      "skill": "unleash-pricing",
+      "title": "Pricing and Unit Economics Analyst",
+      "stage": "experiment",
+      "decision_responsibility": "Set a provisional or supported price test and expose whether the configuration can produce viable contribution and cash flow.",
+      "artifact_template": "pricing.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-experiment", "unleash-prd", "unleash-launch", "unleash-measure", "unleash-choose", "unleash-finance", "unleash-capital", "unleash-decision", "unleash-alternatives", "unleash-advantage", "unleash-wedge"]
+    },
+    {
+      "skill": "unleash-finance",
+      "title": "Linked Finance Modeler",
+      "stage": "measure",
+      "decision_responsibility": "Determine whether the linked operating financial model reconciles for the named decision horizon.",
+      "artifact_template": "finance.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-measure", "unleash-build", "unleash-pricing", "unleash-capital", "unleash-risk", "unleash-scale", "unleash-decision"]
+    },
+    {
+      "skill": "unleash-prd",
+      "title": "Product Requirements Lead",
+      "stage": "product",
+      "decision_responsibility": "Determine whether the evidenced wedge is specified tightly enough for design and implementation.",
+      "artifact_template": "prd.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-ux", "unleash-architecture", "unleash-qa", "unleash-wedge", "unleash-choose", "unleash-needs", "unleash-alternatives", "unleash-advantage", "unleash-interviews", "unleash-experiment", "unleash-pricing", "unleash-risk", "unleash-decision", "unleash-launch"]
+    },
+    {
+      "skill": "unleash-ux",
+      "title": "Product Designer",
+      "stage": "product",
+      "decision_responsibility": "Specify the implementation-ready user flow, interface states, content, accessibility, and interaction behavior.",
+      "artifact_template": "ux-spec.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-architecture", "unleash-build", "unleash-qa", "unleash-prd", "unleash-choose", "unleash-wedge", "unleash-advantage", "unleash-experiment", "unleash-pricing", "unleash-risk", "unleash-decision"]
+    },
+    {
+      "skill": "unleash-architecture",
+      "title": "Software Architect",
+      "stage": "build",
+      "decision_responsibility": "Choose the smallest maintainable technical design that satisfies approved product and interface contracts.",
+      "artifact_template": "architecture.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-build", "unleash-qa", "unleash-prd", "unleash-risk", "unleash-ux", "unleash-experiment", "unleash-pricing", "unleash-decision"]
+    },
+    {
+      "skill": "unleash-build",
+      "title": "Full-Stack Engineer",
+      "stage": "build",
+      "decision_responsibility": "Implement the approved slice in the real repository and prove it with types, tests, documentation, and behavior checks.",
+      "artifact_template": "build-report.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-review", "unleash-qa", "unleash-architecture", "unleash-prd", "unleash-ux", "unleash-risk", "unleash-experiment", "unleash-measure", "unleash-pricing", "unleash-decision"]
+    },
+    {
+      "skill": "unleash-review",
+      "title": "Adversarial Product and Code Reviewer",
+      "stage": "build",
+      "decision_responsibility": "Identify concrete implementation failures, contradictions, missing work, and weak assumptions that block acceptance.",
+      "artifact_template": "review.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-passions", "unleash-needs", "unleash-solutions", "unleash-stars", "unleash-star-opportunities", "unleash-market", "unleash-interviews", "unleash-alternatives", "unleash-advantage", "unleash-network", "unleash-fit", "unleash-gaps", "unleash-team", "unleash-choose", "unleash-wedge", "unleash-experiment", "unleash-pricing", "unleash-finance", "unleash-prd", "unleash-ux", "unleash-architecture", "unleash-build", "unleash-qa", "unleash-launch", "unleash-outreach", "unleash-measure", "unleash-decision", "unleash-scale", "unleash-capital", "unleash-risk", "unleash-context"]
+    },
+    {
+      "skill": "unleash-qa",
+      "title": "QA Lead",
+      "stage": "build",
+      "decision_responsibility": "Test the actual runnable product and decide whether critical behavior is ready for release.",
+      "artifact_template": "qa-report.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-build", "unleash-launch", "unleash-measure", "unleash-choose", "unleash-needs", "unleash-alternatives", "unleash-advantage", "unleash-decision", "unleash-wedge", "unleash-experiment", "unleash-pricing", "unleash-prd", "unleash-ux", "unleash-architecture", "unleash-review", "unleash-risk", "unleash-interviews", "unleash-market"]
+    },
+    {
+      "skill": "unleash-launch",
+      "title": "Launch and Delivery Lead",
+      "stage": "launch",
+      "decision_responsibility": "Determine whether the minimum valuable solution is operationally ready for a bounded launch to the chosen wedge.",
+      "artifact_template": "launch.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-outreach", "unleash-measure", "unleash-risk", "unleash-build", "unleash-qa", "unleash-prd", "unleash-wedge", "unleash-experiment", "unleash-advantage"]
+    },
+    {
+      "skill": "unleash-outreach",
+      "title": "Direct Sales and Outreach Operator",
+      "stage": "launch",
+      "decision_responsibility": "Choose and execute truthful authorized direct outreach to qualified prospects while preserving send-state evidence.",
+      "artifact_template": "outreach.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-measure", "unleash-interviews", "unleash-alternatives", "unleash-build", "unleash-qa", "unleash-launch", "unleash-risk", "unleash-pricing", "unleash-experiment", "unleash-needs", "unleash-advantage"]
+    },
+    {
+      "skill": "unleash-measure",
+      "title": "Measurement Analyst",
+      "stage": "measure",
+      "decision_responsibility": "Calculate what customers actually did relative to the immutable experiment protocol and classify test validity.",
+      "artifact_template": "measurement.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-scale", "unleash-finance", "unleash-decision", "unleash-experiment", "unleash-build", "unleash-qa"]
+    },
+    {
+      "skill": "unleash-decision",
+      "title": "Evidence Review Board",
+      "stage": "decision",
+      "decision_responsibility": "Choose exactly one evidence-backed venture outcome: continue, narrow, redesign, another experiment, pivot, or stop.",
+      "artifact_template": "venture-decision.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-passions", "unleash-needs", "unleash-solutions", "unleash-stars", "unleash-star-opportunities", "unleash-market", "unleash-interviews", "unleash-alternatives", "unleash-advantage", "unleash-network", "unleash-fit", "unleash-gaps", "unleash-team", "unleash-choose", "unleash-wedge", "unleash-experiment", "unleash-pricing", "unleash-finance", "unleash-prd", "unleash-ux", "unleash-architecture", "unleash-build", "unleash-review", "unleash-qa", "unleash-launch", "unleash-outreach", "unleash-measure", "unleash-scale", "unleash-capital", "unleash-risk", "unleash-context"]
+    },
+    {
+      "skill": "unleash-scale",
+      "title": "Scale Strategist",
+      "stage": "scale",
+      "decision_responsibility": "Determine whether one bounded dimension can expand without breaking customer value, quality, economics, or control.",
+      "artifact_template": "scale.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-measure", "unleash-risk", "unleash-passions", "unleash-stars", "unleash-needs", "unleash-solutions", "unleash-market", "unleash-advantage", "unleash-network", "unleash-wedge", "unleash-pricing", "unleash-finance", "unleash-gaps", "unleash-team", "unleash-fit", "unleash-decision", "unleash-capital", "unleash-experiment", "unleash-prd", "unleash-architecture", "unleash-build", "unleash-context"]
+    },
+    {
+      "skill": "unleash-capital",
+      "title": "Capital and Runway Planner",
+      "stage": "founder-fit",
+      "decision_responsibility": "Choose the least costly and least constraining capital path to the next evidence-producing milestone.",
+      "artifact_template": "capital.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-gaps", "unleash-pricing", "unleash-finance", "unleash-measure", "unleash-risk", "unleash-experiment", "unleash-build", "unleash-scale", "unleash-decision"]
+    },
+    {
+      "skill": "unleash-risk",
+      "title": "Risk and Positive-Sum Reviewer",
+      "stage": "research",
+      "decision_responsibility": "Determine which legal, regulatory, security, privacy, safety, accessibility, or stakeholder-harm constraint changes the plan.",
+      "artifact_template": "risk-review.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash-decision", "unleash-prd", "unleash-architecture", "unleash-build", "unleash-choose", "unleash-experiment", "unleash-launch", "unleash-scale", "unleash-capital", "unleash-context"]
+    },
+    {
+      "skill": "unleash-context",
+      "title": "Evidence and Context Steward",
+      "stage": "orientation",
+      "decision_responsibility": "Determine whether venture state and evidence lineage can be recovered reliably without chat history.",
+      "artifact_template": "context-check.md",
+      "required_headings": ["## Decision", "## Evidence", "## Contradictions and unknowns", "## Work product", "## Recommendation", "## Next action", "## Handoff"],
+      "handoff_targets": ["unleash", "unleash-build", "unleash-measure", "unleash-decision"]
+    }
+  ]
+}

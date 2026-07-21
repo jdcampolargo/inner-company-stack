@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash Outreach"
+  short_description: "Run source-backed outreach with truthful results"
+  default_prompt: "Use $unleash-outreach to research and personalize a bounded prospect batch, then draft or send only within explicit authorization. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

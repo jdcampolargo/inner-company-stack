@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash UX"
+  short_description: "Specify concrete flows, states, and interfaces"
+  default_prompt: "Use $unleash-ux to turn the approved PRD into an implementation-ready UX specification. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

@@ -1,0 +1,44 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://inner-company-stack.dev/schemas/project.schema.json",
+  "title": "Inner Company Stack project",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "project_id",
+    "name",
+    "created_at",
+    "updated_at",
+    "current_stage",
+    "thesis",
+    "target_customer"
+  ],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "project_id": { "type": "string", "pattern": "^venture_[a-f0-9]{12}$" },
+    "name": { "type": "string", "minLength": 1, "pattern": "\\S" },
+    "created_at": { "type": "string", "format": "date-time" },
+    "updated_at": { "type": "string", "format": "date-time" },
+    "current_stage": {
+      "enum": [
+        "orientation",
+        "opportunity",
+        "founder-fit",
+        "research",
+        "validation",
+        "advantage",
+        "solution",
+        "experiment",
+        "product",
+        "build",
+        "launch",
+        "measure",
+        "decision",
+        "scale"
+      ]
+    },
+    "thesis": { "type": ["string", "null"], "pattern": "\\S" },
+    "target_customer": { "type": ["string", "null"], "pattern": "\\S" }
+  }
+}

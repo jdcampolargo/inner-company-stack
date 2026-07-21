@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash Network"
+  short_description: "Test network loops, density, and liquidity"
+  default_prompt: "Use $unleash-network to map the participant topology, test the claimed network effect, and design one bounded cold-start experiment. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

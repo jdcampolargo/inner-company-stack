@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash Measure"
+  short_description: "Reproduce results against frozen thresholds"
+  default_prompt: "Use $unleash-measure to calculate these experiment or operating results with explicit denominators, lineage, and frozen-threshold comparisons. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

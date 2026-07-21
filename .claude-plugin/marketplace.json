@@ -1,0 +1,15 @@
+{
+  "name": "inner-company-stack",
+  "description": "Evidence-driven company-building skills for Codex, Claude Code, and compatible agents.",
+  "owner": {
+    "name": "Inner Company Stack contributors"
+  },
+  "plugins": [
+    {
+      "name": "icstack",
+      "source": "./",
+      "description": "Evidence-driven workflows for discovering, validating, building, launching, and learning from a company.",
+      "version": "0.1.0"
+    }
+  ]
+}

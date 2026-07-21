@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+ROOT="$(cd "$(dirname "$0")" && pwd -P)"
+HOST="all"
+
+while [ "$#" -gt 0 ]; do
+  case "$1" in
+    --host)
+      HOST="${2:-}"
+      shift 2
+      ;;
+    --host=*)
+      HOST="${1#--host=}"
+      shift
+      ;;
+    *)
+      echo "Unknown option: $1" >&2
+      exit 1
+      ;;
+  esac
+done
+
+if ! command -v bun >/dev/null 2>&1; then
+  echo "Bun 1.2.0 or newer is required: https://bun.sh" >&2
+  exit 1
+fi
+
+if ! bun -e 'const [major = 0, minor = 0] = Bun.version.split(".").map((part) => Number.parseInt(part, 10)); process.exit(major > 1 || (major === 1 && minor >= 2) ? 0 : 1)'; then
+  echo "Bun 1.2.0 or newer is required; found $(bun --version)." >&2
+  exit 1
+fi
+
+cd "$ROOT"
+bun install --frozen-lockfile
+bun run verify
+bun run src/cli.ts install --host "$HOST"
+
+echo
+echo "Inner Company Stack installed. Start in any project with:"
+echo "  icstack init \"Your venture\""
+echo "Then invoke \$unleash in Codex or /unleash in Claude Code."
+echo
+echo "If icstack is not on PATH, add this to your shell profile:"
+echo '  export PATH="$HOME/.local/bin:$PATH"'

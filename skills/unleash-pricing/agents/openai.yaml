@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash Pricing"
+  short_description: "Ground price in value, costs, and paid behavior"
+  default_prompt: "Use $unleash-pricing to build a transparent economic floor and a paid behavior test without inventing willingness to pay. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

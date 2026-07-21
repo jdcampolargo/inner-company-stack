@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash Advantage"
+  short_description: "Test customer-valued competitive advantage"
+  default_prompt: "Use $unleash-advantage to determine whether this exact customer, need, and solution has a defensible advantage over the real alternatives. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true

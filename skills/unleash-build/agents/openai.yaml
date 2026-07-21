@@ -1,0 +1,6 @@
+interface:
+  display_name: "Unleash Build"
+  short_description: "Implement approved scope with tests and evidence"
+  default_prompt: "Use $unleash-build to implement the approved increment in this repository and verify the exact change. When complete, return control to $unleash; do not ask me to invoke the receiving skill."
+policy:
+  allow_implicit_invocation: true
