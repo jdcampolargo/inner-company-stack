@@ -1,8 +1,14 @@
 # Inner Company Stack
 
-AI skills based on John Chisholm's book <a href="https://amzn.to/4wyEiGF" target="_blank" rel="noopener noreferrer"><em>Unleash Your Inner Company</em></a>.
+AI skills based on John Chisholm's book [*Unleash Your Inner Company*](https://amzn.to/4wyEiGF).
 
 The book offers a practical way to find opportunities that fit who you are, discover real customer needs, build the smallest useful solution, and learn from evidence. Inner Company Stack turns that method into reusable skills for Codex and Claude Code.
+
+<p align="center">
+  <a href="https://amzn.to/4wyEiGF">
+    <img src="assets/unleash-your-inner-company-cover.jpg" alt="Cover of Unleash Your Inner Company by John Chisholm" width="360">
+  </a>
+</p>
 
 ## How it can help you
 

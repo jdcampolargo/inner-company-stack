@@ -19,6 +19,7 @@
     "references",
     "templates",
     "schemas",
+    "assets",
     ".codex-plugin",
     ".claude-plugin",
     "setup",
